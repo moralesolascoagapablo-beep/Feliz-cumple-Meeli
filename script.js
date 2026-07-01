@@ -39,12 +39,6 @@ boton.addEventListener("click", () => {
 
 // 🎵 Botón de música
 
-document.getElementById("playMusic").addEventListener("click", () => {
-
-    alert("Dentro de unos minutos este botón reproducirá una canción especial 💙");
-
-});
-const carta = document.querySelector(".carta");
 
 window.addEventListener("scroll",()=>{
 
