@@ -1,0 +1,294 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: "Segoe UI", sans-serif;
+    overflow-x:hidden;
+    min-height:100vh;
+    background:linear-gradient(
+        to 180deg,
+        #8fa8c0 0%,
+        #b7d5e8 35%,
+        #d9edf5 65%,
+        #eef8fb 100%
+    );
+}
+
+/* Contenido */
+
+.contenido{
+    position:relative;
+    z-index:5;
+    max-width:900px;
+    margin:auto;
+    padding:70px 20px;
+    text-align:center;
+}
+
+h1{
+    font-size:3rem;
+    color:#3f5870;
+    margin-bottom:15px;
+}
+
+.subtitulo{
+    font-size:1.2rem;
+    color:#5b7085;
+    margin-bottom:40px;
+    line-height:1.8;
+}
+
+/* Carta */
+
+.carta{ 
+    display:none;
+
+    background:rgba(255,255,255,.92);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:30px;
+
+    padding:45px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+
+    line-height:2;
+
+    color:#4d4d4d;
+
+}
+
+.carta h2{
+
+    color:#c88a1f;
+
+    margin-bottom:20px;
+
+}
+
+.carta p{
+
+    margin-bottom:22px;
+
+}
+
+blockquote{
+
+    margin:35px 0;
+
+    padding:25px;
+
+    border-left:6px solid #d6b35d;
+
+    background:#fff8e8;
+
+    border-radius:15px;
+
+    font-style:italic;
+
+}
+
+.firma{
+
+    margin-top:45px;
+
+    font-size:1.2rem;
+
+}
+
+/* Botón */
+
+button{
+
+    margin-bottom:35px;
+
+    border:none;
+
+    padding:16px 38px;
+
+    border-radius:40px;
+
+    background:#6f9dd9;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:scale(1.08);
+
+}
+
+/* Nubes */
+
+.cloud{
+
+    position:fixed;
+
+    background:white;
+
+    width:180px;
+
+    height:60px;
+
+    border-radius:60px;
+
+    opacity:.7;
+
+    filter:blur(1px);
+
+}
+
+.cloud::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:80px;
+
+    height:80px;
+
+    background:white;
+
+    border-radius:50%;
+
+    left:20px;
+
+    top:-35px;
+
+}
+
+.cloud::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:90px;
+
+    height:90px;
+
+    background:white;
+
+    border-radius:50%;
+
+    right:20px;
+
+    top:-45px;
+
+}
+
+.cloud1{
+
+    top:70px;
+
+    animation:mover1 40s linear infinite;
+
+}
+
+.cloud2{
+
+    top:180px;
+
+    animation:mover2 55s linear infinite;
+
+}
+
+.cloud3{
+
+    top:320px;
+
+    animation:mover3 48s linear infinite;
+
+}
+
+@keyframes mover1{
+
+    from{left:-250px;}
+
+    to{left:110%;}
+
+}
+
+@keyframes mover2{
+
+    from{left:110%;}
+
+    to{left:-300px;}
+
+}
+
+@keyframes mover3{
+
+    from{left:-220px;}
+
+    to{left:110%;}
+
+}
+/* 🌧️ Lluvia */
+
+#rain{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+}
+
+.gota{
+
+    position:absolute;
+
+    top:-20px;
+
+    width:2px;
+
+    height:18px;
+
+    background:rgba(255,255,255,.8);
+
+    animation:llover linear infinite;
+
+}
+
+@keyframes llover{
+
+    from{
+
+        transform:translateY(-30px);
+
+    }
+
+    to{
+
+        transform:translateY(120vh);
+
+    }
+
+}
+.oculto{
+    opacity:0;
+    transform:translateY(60px);
+    transition:1.2s;
+}
+
+.visible{
+    opacity:1;
+    transform:translateY(0);
+}
